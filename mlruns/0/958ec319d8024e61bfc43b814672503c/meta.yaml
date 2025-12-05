@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/958ec319d8024e61bfc43b814672503c/artifacts
+end_time: 1764892284333
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 958ec319d8024e61bfc43b814672503c
+run_name: masked-fish-62
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764892280918
+status: 4
+tags: []
+user_id: luis

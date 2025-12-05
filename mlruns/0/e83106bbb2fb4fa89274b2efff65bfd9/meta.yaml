@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/e83106bbb2fb4fa89274b2efff65bfd9/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e83106bbb2fb4fa89274b2efff65bfd9
+run_name: languid-sheep-510
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764284902960
+status: 1
+tags: []
+user_id: luis

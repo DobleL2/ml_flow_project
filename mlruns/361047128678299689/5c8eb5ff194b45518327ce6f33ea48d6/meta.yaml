@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/361047128678299689/5c8eb5ff194b45518327ce6f33ea48d6/artifacts
+end_time: 1764285963801
+entry_point_name: ''
+experiment_id: '361047128678299689'
+lifecycle_stage: active
+run_id: 5c8eb5ff194b45518327ce6f33ea48d6
+run_name: aged-hen-327
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764285961575
+status: 3
+tags: []
+user_id: luis

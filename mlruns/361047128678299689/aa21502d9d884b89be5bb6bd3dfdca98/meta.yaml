@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/361047128678299689/aa21502d9d884b89be5bb6bd3dfdca98/artifacts
+end_time: 1764285982994
+entry_point_name: ''
+experiment_id: '361047128678299689'
+lifecycle_stage: active
+run_id: aa21502d9d884b89be5bb6bd3dfdca98
+run_name: blushing-hawk-601
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764285980796
+status: 3
+tags: []
+user_id: luis

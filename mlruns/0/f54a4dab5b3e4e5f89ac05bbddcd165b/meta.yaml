@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/f54a4dab5b3e4e5f89ac05bbddcd165b/artifacts
+end_time: 1764890449763
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f54a4dab5b3e4e5f89ac05bbddcd165b
+run_name: righteous-bear-545
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764890449753
+status: 3
+tags: []
+user_id: luis

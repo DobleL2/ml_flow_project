@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/361047128678299689/b5b8966783a04e9d8d018bfc342af2e7/artifacts
+end_time: 1764285992557
+entry_point_name: ''
+experiment_id: '361047128678299689'
+lifecycle_stage: active
+run_id: b5b8966783a04e9d8d018bfc342af2e7
+run_name: gregarious-worm-313
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764285990377
+status: 3
+tags: []
+user_id: luis

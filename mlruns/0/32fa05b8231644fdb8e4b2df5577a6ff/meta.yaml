@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/32fa05b8231644fdb8e4b2df5577a6ff/artifacts
+end_time: 1764890740244
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 32fa05b8231644fdb8e4b2df5577a6ff
+run_name: treasured-snipe-169
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764890658377
+status: 4
+tags: []
+user_id: luis

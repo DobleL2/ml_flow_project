@@ -1,0 +1,6 @@
+artifact_location: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/361047128678299689
+creation_time: 1764285786340
+experiment_id: '361047128678299689'
+last_update_time: 1764285786340
+lifecycle_stage: active
+name: WineQuality_ElasticNet

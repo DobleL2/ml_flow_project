@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/599c1ae320d742dcadc7961fdc55fb0e/artifacts
+end_time: 1764892310666
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 599c1ae320d742dcadc7961fdc55fb0e
+run_name: monumental-dove-546
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764892307719
+status: 4
+tags: []
+user_id: luis

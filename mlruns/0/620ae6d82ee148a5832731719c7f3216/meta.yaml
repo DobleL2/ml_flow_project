@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/620ae6d82ee148a5832731719c7f3216/artifacts
+end_time: 1764892268952
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 620ae6d82ee148a5832731719c7f3216
+run_name: rare-mare-736
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764892264009
+status: 4
+tags: []
+user_id: luis

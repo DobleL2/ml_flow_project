@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/efd7f37b749f4b92beeea7486c3e384a/artifacts
+end_time: 1764890860378
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: efd7f37b749f4b92beeea7486c3e384a
+run_name: polite-deer-480
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764890856753
+status: 4
+tags: []
+user_id: luis

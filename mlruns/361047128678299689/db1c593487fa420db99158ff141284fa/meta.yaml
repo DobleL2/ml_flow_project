@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/361047128678299689/db1c593487fa420db99158ff141284fa/artifacts
+end_time: 1764285973367
+entry_point_name: ''
+experiment_id: '361047128678299689'
+lifecycle_stage: active
+run_id: db1c593487fa420db99158ff141284fa
+run_name: luminous-panda-692
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764285971151
+status: 3
+tags: []
+user_id: luis

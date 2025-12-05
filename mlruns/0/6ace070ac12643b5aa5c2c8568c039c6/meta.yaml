@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/luis/Desktop/ANYONE/MLFlow/mlruns/0/6ace070ac12643b5aa5c2c8568c039c6/artifacts
+end_time: 1764285080284
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6ace070ac12643b5aa5c2c8568c039c6
+run_name: wise-boar-347
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764284943150
+status: 4
+tags: []
+user_id: luis
